@@ -1,0 +1,10 @@
+{
+  "description": "Kepler's portfolio",
+  "repo": "https://github.com/kepler-dslr/",
+  "owner": {
+    "username": "kepler-dslr"
+  },
+  "record": {
+    "CNAME": "kepler-dslr.github.io"
+  }
+}
